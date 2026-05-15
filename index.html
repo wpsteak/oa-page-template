@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ============================================================== -->
+  <!--  改這裡：頁面標題（Google 搜尋與分頁顯示的文字）                  -->
+  <!-- ============================================================== -->
+  <title>頁面標題 ｜ Orange Apple</title>
+  <meta name="description" content="這頁在做什麼，一兩句講完。會出現在 Google 搜尋結果。">
+
+  <!-- ============================================================== -->
+  <!--  改這裡：Facebook / LINE 分享預覽卡片                            -->
+  <!--  記得改 og-image.png（建議 1200×630）                            -->
+  <!-- ============================================================== -->
+  <meta property="og:title" content="頁面標題 ｜ Orange Apple">
+  <meta property="og:description" content="一兩句說明">
+  <meta property="og:image" content="./assets/og-image.png">
+  <meta property="og:type" content="website">
+
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+
+  <!-- ============================================================== -->
+  <!--  Header 由 Worker 邊緣注入，不要自己加                          -->
+  <!-- ============================================================== -->
+  <oa-header />
+
+  <main>
+
+    <!-- ===== Hero 區（主視覺）===================================== -->
+    <!-- 改文字直接改下面三行；改背景圖改 assets/hero.jpg              -->
+    <section class="hero">
+      <h1>主標題改這裡</h1>
+      <p class="sub">副標題改這裡，一句話講清楚這頁要說什麼。</p>
+      <a class="cta" href="#cta">立即報名</a>
+    </section>
+
+    <!-- ===== 三大特色（卡片區）===================================== -->
+    <!-- 想加更多卡片就複製整個 <article>，貼到下一個                  -->
+    <section class="features">
+      <article>
+        <h3>特色一</h3>
+        <p>說明文字。可以多寫幾行，自動換行不用管。</p>
+      </article>
+      <article>
+        <h3>特色二</h3>
+        <p>說明文字。</p>
+      </article>
+      <article>
+        <h3>特色三</h3>
+        <p>說明文字。</p>
+      </article>
+    </section>
+
+    <!-- ===== CTA 區（收名單表單）===================================== -->
+    <!-- name 屬性會送到後端，請給每個欄位取好懂的名字                  -->
+    <!-- form-name 是這個表單的識別碼，每個 landing page 取一個獨一的    -->
+    <section id="cta" class="cta-section">
+      <h2>留下你的聯絡資訊，我們找你</h2>
+      <oa-form name="REPLACE_ME-lead-2026">
+        <input name="name" placeholder="姓名" required>
+        <input name="phone" placeholder="電話" required>
+        <button>送出</button>
+      </oa-form>
+    </section>
+
+  </main>
+
+  <!-- ============================================================== -->
+  <!--  Footer 由 Worker 邊緣注入，不要自己加                          -->
+  <!-- ============================================================== -->
+  <oa-footer />
+
+</body>
+</html>
